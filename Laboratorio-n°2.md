@@ -1,5 +1,12 @@
 # Introducción
 La experiencia realizada consistió en una introducción al uso de Arduino, esto se logra con prender un led, agregarle un ciclo for , y tener lecturas de un potenciometro
+# Preguntas
+¿que es un led y como funciona?
+El LED, acrónimo de “Light Emitting Diode”, o diodo emisor de luz de estado sólido (solid state), constituye un tipo especial de semiconductor, cuya característica principal es convertir en luz la corriente eléctrica de bajo voltaje que atraviesa su chip y su funcionamiento.
+¿Potencia de funcionamiento del led?
+De acuerdo con las características de funcionamiento de cada LED, el chip puede operar con una tensión o voltaje de polarización directa entre 1 y 4 V (volt) aproximadamente, con una corriente que fluctúa entre 10 y 40 mA (miliampere), que puede variar también de acuerdo con el tamaño y color de luz que emite cada uno en particular. La aplicación de un voltaje o corriente de trabajo por encima del valor establecido por el fabricante para cada diodo LED en particular puede llegar a acortar su vida útil, o también destruirlo.
+¿Que es la velocidad reloj arduino?
+El sistema de reloj determina la velocidad de trabajo del microcontrolador. por ejemplo con 16 MHZ se ejecuta una instrucción en 62,5 nanosegundos (1/16 Mhz), correspondiente a 1 ciclo de máquina
 
 # Desarrollo de actividades
 La actividad se desarrollo en dos fases, la primera consiste en el ensamblado de un circuito simple LED en protoboard, utilizando los pines de Arduino en salida digital para proveer 5V, la corriente del LED debe limitarse con una resistencia adecuada.
