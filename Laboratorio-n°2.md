@@ -12,7 +12,7 @@ El sistema de reloj determina la velocidad de trabajo del microcontrolador. por 
 La actividad se desarrollo en dos fases, la primera consiste en el ensamblado de un circuito simple LED en protoboard, utilizando los pines de Arduino en salida digital para proveer 5V, la corriente del LED debe limitarse con una resistencia adecuada.
 Para ello se hizo uso de un LED rojo, una resistencia (seleccionada de forma aleatoria), los pines 12 del Arduino en modo de salida digital (pinMode(12, OUTPUT)) y el pin GND como tierra para cerrar el circuito. El circuito se armo sobre una protoboard de la siguiente manera:
 
-![](https://github.com/braulio1995/Robotica-Usach/blob/master/Blink.png)
+![](https://github.com/braulio1995/Robotica-Usach/blob/master/laboratirio%202/imagenes/Blink.png)
 
 
 Se utilizaron los siguientes códigos para la experimentación:
@@ -28,7 +28,8 @@ Nota: Para un LED rojo se recomienda utilizar una corriente de 20 mA, para el ca
 Circuitos potenciómetro (análogos)
 Para el uso de señales análogas se requirió el uso de los pines de entrada análoga del Arduino, para este caso se utilizó el pin A0, el pin 5V para energizar el circuito y el pin GND para cerrarlo:
 
-Como se indica en el diagrama:![](https://github.com/braulio1995/Robotica-Usach/blob/master/potenciometro.png)
+Como se indica en el diagrama:
+![](https://github.com/braulio1995/Robotica-Usach/blob/master/laboratirio%202/imagenes/potenciometro.png)
 
 Como se aprecia en el diagrama, se utilizó el potenciómetro para interconexión entre los tres pines, de forma tal que la señal transmitida a través de este varíe en el wiper hacia A0. El circuito se ensamblo de esta forma en la protoboard:
 
